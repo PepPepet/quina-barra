@@ -4,3 +4,5 @@ exe/
 _obsolets/
 _publicacio/
 *.tmp
+
+choco/sortida/

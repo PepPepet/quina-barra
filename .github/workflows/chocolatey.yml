@@ -1,0 +1,39 @@
+# Publica Quina Barra! a Chocolatey quan es publica una Release (etiqueta vX.Y).
+# Fa servir choco/fes-paquet.ps1, el mateix guió que es pot fer anar a mà.
+# Cal el secret CHOCO_API_KEY (la clau de pujada de community.chocolatey.org).
+name: Chocolatey
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      versio:
+        description: "Versió a publicar (p. ex. 1.2)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  chocolatey:
+    runs-on: windows-latest
+    if: ${{ github.event_name == 'workflow_dispatch' || !github.event.release.prerelease }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fes el paquet
+        shell: powershell
+        env:
+          VERSIO: ${{ github.event.inputs.versio || github.event.release.tag_name }}
+        run: ./choco/fes-paquet.ps1 -Versio $env:VERSIO -Sortida sortida -Intents 30
+
+      - name: Puja'l a Chocolatey
+        shell: powershell
+        env:
+          CHOCO_API_KEY: ${{ secrets.CHOCO_API_KEY }}
+        run: |
+          if (-not $env:CHOCO_API_KEY) { throw "Falta el secret CHOCO_API_KEY" }
+          $nupkg = Get-ChildItem sortida -Filter *.nupkg | Select-Object -First 1
+          choco push $nupkg.FullName --source https://push.chocolatey.org/ --api-key $env:CHOCO_API_KEY --limit-output
+          if ($LASTEXITCODE -ne 0) { throw "choco push ha fallat ($LASTEXITCODE)" }

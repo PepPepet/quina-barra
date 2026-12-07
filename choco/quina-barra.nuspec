@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paquet de Chocolatey de Quina Barra!. La versió (0.0) i l'exe els posa choco/fes-paquet.ps1. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>quina-barra</id>
+    <version>0.0</version>
+    <packageSourceUrl>https://github.com/PepPepet/quina-barra/tree/main/choco</packageSourceUrl>
+    <owners>PepPepet</owners>
+    <title>Quina Barra!</title>
+    <authors>Pep Payo</authors>
+    <projectUrl>https://github.com/PepPepet/quina-barra</projectUrl>
+    <licenseUrl>https://github.com/PepPepet/quina-barra/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/PepPepet/quina-barra</projectSourceUrl>
+    <docsUrl>https://github.com/PepPepet/quina-barra#readme</docsUrl>
+    <bugTrackerUrl>https://github.com/PepPepet/quina-barra/issues</bugTrackerUrl>
+    <tags>weather forecast taskbar widget catalan tray portable freeware foss</tags>
+    <summary>The weather of your town in the Windows taskbar, in Catalan and other languages.</summary>
+    <description><![CDATA[Quina Barra! puts the weather of the places you choose in the Windows 11 taskbar: temperature and icon next to the clock, and a panel with the forecast, rain radar, air quality and more.
+
+* Made in Catalan, also available in Valencian, Algherese, Aranese, Occitan, Galician, Basque, Asturian, Aragonese and English (the app follows the Windows language).
+* You always choose the places by hand; it never locates you by IP.
+* Temperature is the average of three weather models (Open-Meteo).
+* Free and open source (MIT). A single portable exe, no installer, no telemetry.
+
+The package adds a Start menu shortcut. The app can start with Windows from its own settings. Upgrading or uninstalling the package closes the app first; after an upgrade it is opened again.
+
+*El temps del teu poble a la barra de tasques de Windows, en català.*
+]]></description>
+    <releaseNotes>https://github.com/PepPepet/quina-barra/releases</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
