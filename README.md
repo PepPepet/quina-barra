@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo/png/logo-horitzontal-1600.png" width="640" alt="Quina Barra!"></p>
+
 # Quina Barra!
 
 *El temps del teu poble a la barra de tasques, en català.*
