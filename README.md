@@ -2,6 +2,8 @@
 
 # Quina Barra!
 
+**Català** · [English](README.en.md)
+
 *El temps del teu poble a la barra de tasques, en català.*
 
 <sub>El temps del teu poble a la barra de tasques, en valencià · O tempo da túa vila na barra de tarefas, en galego · Zure herriko eguraldia ataza-barran, euskaraz · El tiempu del to pueblu na barra de xeres, n'asturianu · O tiempo d'o tuyo lugar en a barra de fayenas, en aragonés · Lo temps de ton vilatge dins la barra de prètzfaches, en occitan · Eth temps deth tòn pòble ena barra de prètzhèts, en aranés · Lo temps de la tua vila a la barra de tasques, en alguerés.</sub>
@@ -128,7 +130,7 @@ Les proves dels plurals, de les llengües de reserva i dels codis de llengua:
 powershell -NoProfile -ExecutionPolicy Bypass -File src\proves\prova-plurals.ps1
 ```
 
-Els suggeriments i els errors, a les [incidències](https://github.com/PepPepet/quina-barra/issues), en català.
+Els suggeriments i els errors, a les [incidències](https://github.com/PepPepet/quina-barra/issues), en català o en anglès.
 
 ## Autoria i llicència
 
@@ -140,6 +142,4 @@ Les regles de plural de `src/plurals/` són les dades de [CLDR](https://cldr.uni
 
 ## In English
 
-**Quina Barra!** puts your town's weather on the left of the Windows 11 taskbar, where Windows' own weather widget used to be, with no news and no ads. It was made in Catalan, and it also speaks English and eight other languages; if your Windows language isn't one of them, it shows up in English. [Download the latest version](https://github.com/PepPepet/quina-barra/releases/latest): a single `QuinaBarra.exe`, no installer. You choose your places (it never guesses your location from your IP), and the temperature is the average of three weather models.
-
-Translations are plain jquery.i18n files in `src/textos/`: `en.json` is the source and `qqq.json` documents every message. Plurals follow the CLDR rules used by MediaWiki, and right-to-left languages are supported.
+The full README in English is in **[README.en.md](README.en.md)**.
