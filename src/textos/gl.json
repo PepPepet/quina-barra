@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Pep Payo"
+			"Pep Payo",
+			"Toliño"
 		]
 	},
 	"nom-llengua": "galego",
@@ -189,7 +190,7 @@
 	"ara-maxmin": "Máxima $1° · Mínima $2°",
 	"ara-actualitzat": "Actualizado: $1",
 	"ara-font": "Datos: Open-Meteo",
-	"ara-font-models": "Datos: Open-Meteo · media de $1 modelos",
+	"ara-font-models": "Datos: Open-Meteo · media {{PLURAL:$1|dun modelo|de $1 modelos}}",
 	"ara-sense-connexio": "Sen conexión. Volverei tentalo dentro dun anaco.",
 	"lloc-ajuda": "Clic: ver o tempo de aquí · Arrastrar: cambiar a orde · Botón dereito: opcións",
 	"lloc-principal": "Lugar principal (o da barra)",
