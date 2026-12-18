@@ -99,7 +99,7 @@ Per desinstal·lar-lo: desmarca **Engega amb el Windows**, tria **Tanca el giny*
 `QuinaBarra.exe` no té una signatura digital de pagament, i per això el Windows avisa el primer cop que l'obres. Per comprovar que és el de debò:
 
 - L'**empremta SHA-256** de cada versió és a les notes de la seva [release](https://github.com/PepPepet/quina-barra/releases).
-- **Anàlisi de la 1.2 a [VirusTotal](https://www.virustotal.com/gui/file/670fd10ba157f63b1fd2ffa2ca1f95b4159ffbd1091e43871c368ee34c2ded10)**: **0 de 69** antivirus el marquen (reanàlisi del 2/12/2026). Al principi en marcaven 3 per detecció automàtica (CrowdStrike Falcon, SecureAge i Trapmine), un fals positiu habitual en programes petits i nous sense signatura de pagament: els vam avisar i ho han corregit. Amb les versions noves pot tornar a passar durant uns dies.
+- **Anàlisi de la 1.3 a [VirusTotal](https://www.virustotal.com/gui/file/fc003cee31edcdd0fa1fd8572d5e6dedc1865375652f21d151f49e85e193dac3)**: **3 de 68** antivirus el marquen (18/12/2026): Malwarebytes, SecureAge i Trapmine, tots tres per detecció automàtica (aprenentatge automàtic). És un fals positiu habitual en programes petits i nous sense signatura de pagament. Amb la 1.2 també en van ser 3 els primers dies i va acabar en 0 de 69.
 - **Analitza'l amb l'antivirus del Windows**: botó dret sobre `QuinaBarra.exe` → *Mostra més opcions* → **Analitza amb Microsoft Defender**. O a PowerShell, des de la carpeta on el tinguis: `& "$env:ProgramFiles\Windows Defender\MpCmdRun.exe" -Scan -ScanType 3 -File "$PWD\QuinaBarra.exe"` (ha de dir *found no threats*).
 - El **codi és obert**: el pots llegir i compilar tu mateix (vegeu més avall).
 

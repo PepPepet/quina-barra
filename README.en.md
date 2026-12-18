@@ -99,7 +99,7 @@ To uninstall it: untick **Start with Windows**, choose **Close the widget** and 
 `QuinaBarra.exe` has no paid digital signature, which is why Windows warns you the first time you open it. To check that it's the genuine one:
 
 - The **SHA-256 fingerprint** of each version is in the notes of its [release](https://github.com/PepPepet/quina-barra/releases).
-- **Scan of 1.2 on [VirusTotal](https://www.virustotal.com/gui/file/670fd10ba157f63b1fd2ffa2ca1f95b4159ffbd1091e43871c368ee34c2ded10)**: **0 out of 69** antivirus engines flag it (rescan of 2 December 2026). At first, 3 flagged it through automatic detection (CrowdStrike Falcon, SecureAge and Trapmine), a common false positive with small, new programs without a paid signature: we reported it and they fixed it. It may happen again for a few days with new versions.
+- **Scan of 1.3 on [VirusTotal](https://www.virustotal.com/gui/file/fc003cee31edcdd0fa1fd8572d5e6dedc1865375652f21d151f49e85e193dac3)**: **3 out of 68** antivirus engines flag it (18 December 2026): Malwarebytes, SecureAge and Trapmine, all three through automatic detection (machine learning). This is a common false positive with small, new programs without a paid signature. With 1.2 it was also 3 in the first few days and ended up at 0 out of 69.
 - **Scan it with the Windows antivirus**: right-click `QuinaBarra.exe` → *Show more options* → **Scan with Microsoft Defender**. Or in PowerShell, from the folder where you keep it: `& "$env:ProgramFiles\Windows Defender\MpCmdRun.exe" -Scan -ScanType 3 -File "$PWD\QuinaBarra.exe"` (it should say *found no threats*).
 - The **code is open**: you can read it and compile it yourself (see below).
 
