@@ -31,7 +31,7 @@ Giny per a Windows 11 que posa **el temps del teu poble** a l'esquerra de la bar
 - **Radar de pluja** de les últimes 2 hores, animat, sobre un mapa d'OpenStreetMap.
 - **Configuració** (roda dentada del menú ⋯): la llengua i **Personalitza el panell**, per triar quins blocs vols veure i en quin ordre. El que amaguis ja no es baixa d'internet.
 - Als municipis de Catalunya, enllaç directe a la previsió de **Meteocat**.
-- **En deu llengües**: català, valencià, gallec, basc, asturià, aragonès, occità, aranès, alguerès i anglès. Agafa la del Windows si la té (si no, en una instal·lació nova surt en anglès; si ja el tenies d'abans, en català), i la pots canviar a **Configuració**. Preparat per a llengües de dreta a esquerra, com l'àrab o l'hebreu.
+- **En onze llengües**: català, valencià, gallec, basc, asturià, aragonès, occità, aranès, alguerès, anglès i luxemburguès (aquesta, tot just començada: el que falta surt en anglès). Agafa la del Windows si la té (si no, en una instal·lació nova surt en anglès; si ja el tenies d'abans, en català), i la pots canviar a **Configuració**. Preparat per a llengües de dreta a esquerra, com l'àrab o l'hebreu.
 - Mode clar, fosc o com el Windows. S'amaga quan mires un vídeo a pantalla completa.
 - Lleuger: uns 100 MB de memòria i pràcticament gens de processador.
 
@@ -71,16 +71,18 @@ Un cop al dia mira si hi ha una versió nova. No la baixa ni la instal·la pel s
 | Occità | `src/textos/oc.json` |
 | Aranès | `src/textos/oc-aranes.json` |
 | Alguerès | `src/textos/ca-alguer.json` |
+| Luxemburguès (començat) | `src/textos/lb.json` |
 
 <p>
   <img src="docs/captures/panell-gl.png" width="380" alt="Panell en gallec">
   <img src="docs/captures/panell-eu.png" width="380" alt="Panell en basc">
 </p>
 
-Som de Catalunya i el giny l'hem fet en català. Les altres llengües les hem traduït amb l'ajuda de Claude, la IA d'Anthropic, i les hem revisat amb cura, però no som lingüistes: si hi trobes errors, els suggeriments són benvinguts. El giny tria la llengua del Windows si la té (el Windows té català, valencià, gallec i basc) i, si no, surt en anglès (o en català, si ja el tenies abans de la 1.2); la pots triar a mà a **Configuració**.
+Som de Catalunya i el giny l'hem fet en català. El luxemburguès és de la comunitat de [translatewiki.net](https://translatewiki.net/wiki/Translating:Quina_Barra!). Les altres llengües les hem traduït amb l'ajuda de Claude, la IA d'Anthropic, i les hem revisat amb cura, però no som lingüistes: si hi trobes errors, els suggeriments són benvinguts. El giny tria la llengua del Windows si la té (el Windows té català, valencià, gallec i basc) i, si no, surt en anglès (o en català, si ja el tenies abans de la 1.2); la pots triar a mà a **Configuració**.
 
 Per a qui vulgui traduir-lo:
 
+- **La manera més fàcil és a [translatewiki.net](https://translatewiki.net/wiki/Translating:Quina_Barra!)**, des del navegador: les traduccions arriben soles aquí quan una llengua en té almenys un 25 %. El valencià, l'aranès i l'alguerès no hi són: per a aquestes, obre una [incidència](https://github.com/PepPepet/quina-barra/issues).
 - Cada llengua és un fitxer de text al format de jquery.i18n (el de translatewiki.net), amb els codis de llengua de MediaWiki. **L'original per traduir és l'anglès** (`en.json`), i `src/textos/qqq.json` explica on surt cada text i què és cada `$1`.
 - Llengua nova = afegir-hi el fitxer i compilar: surt sola al selector. Si hi falta algun text, surt el de la llengua mare (valencià i alguerès → català; aranès → occità) o, al final, l'anglès.
 - `{{PLURAL:$1|...}}` accepta totes les formes de plural de la llengua, en l'ordre de MediaWiki (regles de CLDR a `src/plurals/`), i les formes explícites com `0=...`.

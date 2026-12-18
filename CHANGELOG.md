@@ -2,7 +2,18 @@
 
 Totes les versions de **Quina Barra!**, de la més nova a la més antiga.
 
-## [1.2] · sense publicar
+## [1.3] · 18/12/2026
+
+Icona nova i les primeres traduccions de la comunitat.
+
+- **Icona nova**: la barra de tasques amb les quatre barres. Als 16, 20 i 24 píxels porta un dibuix simplificat perquè es vegi neta.
+- **El giny ja es pot traduir a [translatewiki.net](https://translatewiki.net/wiki/Translating:Quina_Barra!)**: les traduccions de la comunitat arriben soles al repositori.
+- **Luxemburguès** (nou, de Volvox): tot just començat, 88 textos de 338; el que falta surt en anglès.
+- **Gallec**: plural corregit a la línia de les dades del panell (Toliño).
+- El paquet de **Chocolatey** (`choco install quina-barra`) ara porta icona.
+- El codi del programa és el mateix que el de la 1.2.
+
+## [1.2] · 24/11/2026
 
 Ara també parla anglès i està preparat perquè la comunitat de [translatewiki.net](https://translatewiki.net/) el pugui traduir a qualsevol llengua.
 

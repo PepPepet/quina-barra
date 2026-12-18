@@ -4,7 +4,7 @@
 
 [Català](README.md) · **English**
 
-*Your town's weather on the Windows taskbar, in Catalan (and nine other languages).*
+*Your town's weather on the Windows taskbar, in Catalan (and ten other languages).*
 
 A widget for Windows 11 that puts **your town's weather** on the left of the taskbar, where Windows' own weather widget used to be (yes, the one that sometimes talks to you in Arabic), but **in your language** and with no news and no ads.
 
@@ -31,7 +31,7 @@ The screenshots show the widget in Catalan, the language it was made in.
 - **Rain radar** for the last 2 hours, animated, on an OpenStreetMap map.
 - **Settings** (gear icon in the ⋯ menu): the language and **Customize the panel**, to choose which blocks you want to see and in what order. Whatever you hide is no longer downloaded.
 - For municipalities in Catalonia, a direct link to the **Meteocat** forecast.
-- **In ten languages**: Catalan, Valencian, Galician, Basque, Asturian, Aragonese, Occitan, Aranese, Algherese and English. It follows your Windows language if it has it (otherwise a new installation shows up in English; if you already had it before, in Catalan), and you can change it in **Settings**. Ready for right-to-left languages such as Arabic or Hebrew.
+- **In eleven languages**: Catalan, Valencian, Galician, Basque, Asturian, Aragonese, Occitan, Aranese, Algherese, English and Luxembourgish (only just started: whatever is missing shows up in English). It follows your Windows language if it has it (otherwise a new installation shows up in English; if you already had it before, in Catalan), and you can change it in **Settings**. Ready for right-to-left languages such as Arabic or Hebrew.
 - Light mode, dark mode or the same as Windows. It hides while you watch a full-screen video.
 - Lightweight: about 100 MB of memory and practically no CPU.
 
@@ -71,16 +71,18 @@ Once a day it checks whether there is a new version. It doesn't download or inst
 | Occitan | `src/textos/oc.json` |
 | Aranese | `src/textos/oc-aranes.json` |
 | Algherese | `src/textos/ca-alguer.json` |
+| Luxembourgish (started) | `src/textos/lb.json` |
 
 <p>
   <img src="docs/captures/panell-gl.png" width="380" alt="Panel in Galician">
   <img src="docs/captures/panell-eu.png" width="380" alt="Panel in Basque">
 </p>
 
-We are from Catalonia and we made the widget in Catalan. We translated the other languages with the help of Claude, Anthropic's AI, and reviewed them carefully, but we are not linguists: if you find mistakes, suggestions are welcome. The widget picks your Windows language if it has it (Windows has Catalan, Valencian, Galician and Basque) and, if not, it shows up in English (or in Catalan, if you already had it before 1.2); you can pick it by hand in **Settings**.
+We are from Catalonia and we made the widget in Catalan. Luxembourgish comes from the [translatewiki.net](https://translatewiki.net/wiki/Translating:Quina_Barra!) community. We translated the other languages with the help of Claude, Anthropic's AI, and reviewed them carefully, but we are not linguists: if you find mistakes, suggestions are welcome. The widget picks your Windows language if it has it (Windows has Catalan, Valencian, Galician and Basque) and, if not, it shows up in English (or in Catalan, if you already had it before 1.2); you can pick it by hand in **Settings**.
 
 For anyone who wants to translate it:
 
+- **The easiest way is on [translatewiki.net](https://translatewiki.net/wiki/Translating:Quina_Barra!)**, from your browser: translations arrive here by themselves once a language is at least 25% done. Valencian, Aranese and Algherese are not there: for those, open an [issue](https://github.com/PepPepet/quina-barra/issues).
 - Each language is a text file in the jquery.i18n format (the one translatewiki.net uses), with MediaWiki language codes. **The source to translate is English** (`en.json`), and `src/textos/qqq.json` explains where each message appears and what each `$1` is.
 - A new language = add its file and compile: it shows up in the selector by itself. If a message is missing, the one from the parent language is used (Valencian and Algherese → Catalan; Aranese → Occitan) or, as a last resort, English.
 - `{{PLURAL:$1|...}}` accepts all the plural forms of the language, in MediaWiki order (CLDR rules in `src/plurals/`), as well as explicit forms such as `0=...`.

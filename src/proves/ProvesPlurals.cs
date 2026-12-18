@@ -178,13 +178,14 @@ namespace TempsBarra
 
             // L'exe porta l'anglès i les nou llengües de la 1.1, i qqq no compta com a llengua
             List<string> reals = G.LlenguesDisponibles();
-            foreach (string c in new[] { "en", "ca", "ca-valencia", "ca-alguer", "gl", "eu", "ast", "an", "oc", "oc-aranes" })
+            string[] nostres = { "en", "ca", "ca-valencia", "ca-alguer", "gl", "eu", "ast", "an", "oc", "oc-aranes" };
+            foreach (string c in nostres)
                 Igual(true, reals.Contains(c), "llengua disponible " + c);
             Igual(false, reals.Contains("qqq"), "qqq no és una llengua");
 
-            // Menú de llengües: ordre alfabètic del nom, amb la inicial en majúscula
+            // Menú de llengües: ordre alfabètic del nom, amb la inicial en majúscula (sense comptar les que hi afegeixi translatewiki)
             Igual("Alguerés, Aragonés, Aranés, Asturianu, Català, English, Euskara, Galego, Occitan, Valencià",
-                string.Join(", ", G.LlenguesPerNom().Select(G.NomLlenguaMenu)), "menú de llengües");
+                string.Join(", ", G.LlenguesPerNom().Where(c => nostres.Contains(c)).Select(G.NomLlenguaMenu)), "menú de llengües");
             Igual("català", G.NomLlengua("ca"), "al fitxer, el nom es queda en minúscula");
             // Una llengua sense «nom-llengua» (o sense fitxer) agafa el nom que en sap el Windows, sense la regió
             Igual("Deutsch", G.NomLlengua("de"), "nom de reserva del Windows");
